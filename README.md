@@ -7,13 +7,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/xiaolizhezhiyu/battlefield_NMU/releases/latest/download/NMU-Windows-x64.zip"><img src="docs/assets/download.svg" width="31%" alt="下载 Windows x64 版"></a>
-  <a href="NMU_Reborn/README.md"><img src="docs/assets/guide.svg" width="31%" alt="查看玩法与按键"></a>
-  <a href="docs/DEVELOPMENT.md"><img src="docs/assets/develop.svg" width="31%" alt="从源码运行"></a>
+  <a href="https://github.com/xiaolizhezhiyu/battlefield_NMU/releases/latest/download/NMU-Windows-x64.zip"><picture><source media="(max-width: 600px)" srcset="docs/assets/download-small.svg"><img src="docs/assets/download.svg" width="31%" alt="下载 Windows x64 版"></picture></a>
+  <a href="NMU_Reborn/README.md"><picture><source media="(max-width: 600px)" srcset="docs/assets/guide-small.svg"><img src="docs/assets/guide.svg" width="31%" alt="查看玩法与按键"></picture></a>
+  <a href="docs/DEVELOPMENT.md"><picture><source media="(max-width: 600px)" srcset="docs/assets/develop-small.svg"><img src="docs/assets/develop.svg" width="31%" alt="从源码运行"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/xiaolizhezhiyu/battlefield_NMU/releases/latest">版本与校验值</a>　·　<a href="JiangningCampus/README.md">江宁校区模型</a>　·　<a href="NMU_Reborn/legal/Credits.txt">素材鸣谢</a>　·　<a href="docs/README.en.md">English</a>
+  <a href="https://github.com/xiaolizhezhiyu/battlefield_NMU/releases/latest">发行记录</a>　·　<a href="JiangningCampus/README.md">校区模型</a>　·　<a href="NMU_Reborn/legal/Credits.txt">素材鸣谢</a>　·　<a href="docs/README.en.md">English</a>
 </p>
 
 ## 从空中部署，到水下穿行
@@ -44,7 +44,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="docs/screenshots/dive_lake_deep.png"><img src="docs/screenshots/dive_lake_deep.png" alt="水面下的气泡、水草与游泳角色"></a>
-      <br><strong>河道穿行　/　游泳与潜水</strong><br>
+      <br><strong>河道穿行　/　水下视角</strong><br>
       沿岸走入深水，按住 Ctrl 下潜。用 V 切换视角，抬头能看见水面的折射和上升的气泡。
     </td>
     <td width="50%" valign="top">
@@ -77,12 +77,10 @@
 
 ## 从源码运行
 
-用 **Godot 4.7.2** 导入下表中的一个工程，等资源导入完成后按 **F5**。两个工程各自独立，仓库根目录只负责组织文件。
+用 **Godot 4.7.2** 导入以下任一工程，等资源导入完成后按 **F5**。两个工程各自独立。
 
-| 工程 | 入口 | 内容 |
-| --- | --- | --- |
-| [暮澜行动](NMU_Reborn/) | [NMU_Reborn/project.godot](NMU_Reborn/project.godot) | 当前游戏、AI、局域网、漫游与比赛 |
-| [江宁校区原型](JiangningCampus/) | [JiangningCampus/Godot/project.godot](JiangningCampus/Godot/project.godot) | 早期多人漫游、Sculta 模型与地形工具，使用 UDP 9999 |
+- **[暮澜行动](NMU_Reborn/)** 包含当前游戏的全部模式与联机功能。导入 [`NMU_Reborn/project.godot`](NMU_Reborn/project.godot)。
+- **[江宁校区原型](JiangningCampus/)** 保留了早期多人漫游、Sculta 模型与地形工具。导入 [`JiangningCampus/Godot/project.godot`](JiangningCampus/Godot/project.godot)，联机使用 UDP 9999。
 
 [开发、导出与复测](docs/DEVELOPMENT.md) · [贡献指南](CONTRIBUTING.md) · [报告问题](https://github.com/xiaolizhezhiyu/battlefield_NMU/issues/new/choose)
 

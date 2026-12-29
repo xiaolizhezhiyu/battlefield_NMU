@@ -92,7 +92,7 @@
 
 [双进程联机命中](../docs/screenshots/versus_contact_1.png) · [联机结算](../docs/screenshots/versus_results_0.png) · [雨中骑行](../docs/screenshots/bike_lake_rain.png) · [冲过彩门](../docs/screenshots/race_gate.png) · [江宁实景](../docs/screenshots/tour.png) · [游戏设置](../docs/screenshots/settings.png)
 
-[随队部署](../docs/screenshots/squad_deploy_lake.png) · [湖畔游泳](../docs/screenshots/dive_lake_swim.png) · [潜水画面](../docs/screenshots/dive_lake_deep.png) · [天元湖](../docs/screenshots/dive_tour_swim.png)
+[随队部署](../docs/screenshots/squad_deploy_lake.png) · [湖畔游泳](../docs/screenshots/dive_lake_swim.png) · [潜水画面](../docs/screenshots/dive_lake_deep.png) · [天元湖](../docs/screenshots/dive_tour_swim.png) · [限时取景](../docs/screenshots/photo_ingame.png)
 
 联机截图来自本机双进程自动测试。游泳视频使用预设的入水起点和自动操作，展示游戏内的视角切换。新版交锋视频使用单人模式自动操作录制，演示中提前进入阵雨阶段。实机正常对局从晴天开始。
 
