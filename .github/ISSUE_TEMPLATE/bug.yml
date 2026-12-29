@@ -1,0 +1,30 @@
+name: 问题反馈
+description: 报告游戏、联机、画面或导出问题
+title: "[问题] "
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: 版本和运行环境
+      description: 请填写发行版本或提交号、系统版本。画面问题请补充显卡和驱动。
+    validations:
+      required: true
+  - type: input
+    id: mode
+    attributes:
+      label: 地图和模式
+      placeholder: 湖畔争夺，四人对抗，加入者视角
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎样复现
+      description: 从启动或部署开始，按顺序写下操作。
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 预期和实际结果
+      description: 可附截图或关键日志。请先遮挡个人路径、IP 地址和其他隐私信息。
+    validations:
+      required: true

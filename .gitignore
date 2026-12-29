@@ -1,0 +1,33 @@
+# Godot editor state, imported resources and local credentials
+.godot/
+.import/
+.mono/
+export_credentials.cfg
+*.translation
+*.tmp
+*.log
+
+# Keep the export preset, launcher, instructions and .gdignore in source control.
+/NMU_Reborn/build/*
+!/NMU_Reborn/build/.gdignore
+!/NMU_Reborn/build/快速枪战.cmd
+!/NMU_Reborn/build/玩法说明.txt
+
+# Tests write screenshots and demonstration recordings here.
+# Curated screenshots live in docs/screenshots, videos in GitHub Releases.
+/NMU_Reborn/previews/*.png
+/NMU_Reborn/previews/*.mp4
+/NMU_Reborn/previews/*.avi
+
+# Python tools, local environment and editor files
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store

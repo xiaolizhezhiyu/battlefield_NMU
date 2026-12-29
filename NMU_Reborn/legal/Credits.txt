@@ -1,0 +1,39 @@
+战地 NMU · 暮澜行动
+原创游戏项目。与南京医科大学、Electronic Arts 和 DICE 无隶属、合作或授权关系。
+两张团队对局地图为艺术创作。江宁实景采用近似建模，地面单位为米，水深、树木、外围城市等均为场景设定。
+
+实景地图数据 © OpenStreetMap contributors, ODbL 1.0
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+原始区域数据为用户提供的 jiangsu-261210.osm.pbf。江宁校区的模型、地形与道路参考了该数据和校方校园图。
+https://www.njmu.edu.cn/xydt/
+实景照片参考
+https://zs.njmu.edu.cn/_s90/3443/list.psp
+https://zs.njmu.edu.cn/2024/0410/c3443a259521/page.htm
+https://zs.njmu.edu.cn/2024/0410/c3443a259520/page.htm
+https://zs.njmu.edu.cn/2024/0410/c3443a259519/page.htm
+片区配色参考 Esri World Imagery，项目没有分发瓦片或校方照片。
+https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer
+
+Poly Haven 纹理、法线、粗糙度及天空，CC0 1.0
+https://polyhaven.com/license
+https://polyhaven.com/a/grass_ground
+https://polyhaven.com/a/leafy_grass
+https://polyhaven.com/a/asphalt_02
+https://polyhaven.com/a/concrete_pavers_02
+https://polyhaven.com/a/rocky_terrain_02
+https://polyhaven.com/a/qwantani_sunset_puresky
+https://polyhaven.com/a/concrete_wall_004
+https://polyhaven.com/a/red_brick_03
+https://polyhaven.com/a/brown_mud_leaves_01
+https://polyhaven.com/a/weathered_brown_planks
+
+植被参考 Daniel Greenheck 的 EZ Tree，随附 MIT 许可见 EZ-Tree.txt。
+https://github.com/dgreenheck/ez-tree
+实景天空遮蔽烘焙工具参考 Godot Ray Tracing，随附 MIT 许可见 Godot-Ray-Tracing.txt。
+https://github.com/starstudio445-max/Godot-Ray-Tracing
+运行引擎 Godot 4.7.2。Godot MIT 许可及第三方鸣谢
+https://godotengine.org/license/
+https://godotengine.org/license/#third-party
+https://github.com/godotengine/godot/blob/4.7.2-stable/COPYRIGHT.txt
+音乐和音效为本项目合成，生成脚本见工程 previews/compose.py、previews/prism_audio.py 和 previews/swim_audio.py。角色、自行车、手持装置、彩门、雕塑和界面为本项目制作。

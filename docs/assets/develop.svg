@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 246 62" width="246" height="62" role="img" aria-labelledby="title">
+  <title id="title">从源码运行</title>
+  <path fill="#0b4047" d="M9 0h237v53l-9 9H0V9z"/>
+  <path d="m26 23-8 8 8 8m16-16 8 8-8 8m-5-20-6 24" stroke="#80eddf" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" fill="none"/>
+  <g font-family="Arial,Microsoft YaHei,PingFang SC,sans-serif" font-weight="bold">
+    <text fill="#fff6df" x="64" y="29" font-size="19">从源码运行</text>
+    <text fill="#80eddf" x="65" y="46" font-size="11" letter-spacing="2">GODOT 4.7.2</text>
+  </g>
+  <path d="M221 49h9l7-7" stroke="#80eddf" stroke-width="2" fill="none"/>
+</svg>

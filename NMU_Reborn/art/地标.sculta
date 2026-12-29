@@ -1,0 +1,1 @@
+nmu_dusk_ribbon = torus(3.3,0.38) | scale(1,0.58,1) | rot(63,35,12) | move(0,0,2.95) | mat("vermillion",color=(0.8,0.1,0.045),metallic=0.43,roughness=0.24) | smooth(angle=48)
